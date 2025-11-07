@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donut Haven | Sweet Treats Daily</title>
+  <style>
+    /* ===== Reset & Base Styles ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #fff8f2;
+      color: #4b2e05;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    /* ===== Header ===== */
+    header {
+      background-color: #f8b195;
+      text-align: center;
+      padding: 2rem 1rem;
+      color: #fff;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+    }
+
+    /* ===== Hero Section ===== */
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 1rem;
+      background-color: #fbeae7;
+      text-align: center;
+    }
+
+    .hero img {
+      width: 200px;
+      margin-bottom: 1.5rem;
+      border-radius: 50%;
+      border: 6px solid #f8b195;
+      transition: transform 0.3s ease;
+    }
+
+    .hero img:hover {
+      transform: scale(1.1);
+    }
+
+    .hero h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: #7b3f00;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #f67280;
+      color: #fff;
+      padding: 12px 30px;
+      border-radius: 30px;
+      font-weight: 600;
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #c06c84;
+    }
+
+    /* ===== About Section ===== */
+    .about {
+      padding: 3rem 1rem;
+      text-align: center;
+      background-color: #fff8f2;
+    }
+
+    .about h3 {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+      color: #7b3f00;
+    }
+
+    .about p {
+      max-width: 600px;
+      margin: 0 auto;
+      color: #5d4037;
+    }
+
+    /* ===== Menu Section ===== */
+    .menu {
+      background-color: #fde2e4;
+      padding: 3rem 1rem;
+      text-align: center;
+    }
+
+    .menu h3 {
+      font-size: 1.8rem;
+      margin-bottom: 2rem;
+      color: #7b3f00;
+    }
+
+    .menu-items {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .menu-item {
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+      padding: 1.5rem;
+      transition: transform 0.3s ease;
+    }
+
+    .menu-item:hover {
+      transform: translateY(-5px);
+    }
+
+    .menu-item img {
+      border-radius: 15px;
+      margin-bottom: 1rem;
+    }
+
+    .menu-item h4 {
+      font-size: 1.2rem;
+      color: #7b3f00;
+      margin-bottom: 0.5rem;
+    }
+
+    .price {
+      font-weight: bold;
+      color: #f67280;
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      background-color: #f8b195;
+      color: #fff;
+      text-align: center;
+      padding: 2rem 1rem;
+      margin-top: 2rem;
+    }
+
+    footer a {
+      color: #fff;
+      margin: 0 8px;
+      font-weight: 600;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2rem;
+      }
+
+      .hero h2 {
+        font-size: 1.5rem;
+      }
+
+      .btn {
+        padding: 10px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>🍩 Donut Haven</h1>
+    <p>Sweet Treats Baked Fresh Daily</p>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/69/Glazed-Donut.jpg" alt="Glazed Donut">
+    <h2>Indulge in Happiness</h2>
+    <a href="#menu" class="btn">Shop Donuts</a>
+  </section>
+
+  <!-- About Us -->
+  <section class="about" id="about">
+    <h3>Our Story</h3>
+    <p>At Donut Haven, we believe every day deserves a little sweetness. Our donuts are hand-crafted with love, using the finest ingredients and a sprinkle of happiness in every bite. Come taste the magic!</p>
+  </section>
+
+  <!-- Menu Section -->
+  <section class="menu" id="menu">
+    <h3>Our Donut Menu</h3>
+    <div class="menu-items">
+      <div class="menu-item">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/99/Chocolate_Frosted_Donut.png" alt="Chocolate Donut">
+        <h4>Chocolate Frosted</h4>
+        <p>Rich cocoa glaze with rainbow sprinkles</p>
+        <p class="price">$2.50</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Boston_Creme_Donut.png" alt="Boston Cream">
+        <h4>Boston Cream</h4>
+        <p>Filled with vanilla custard and topped with chocolate</p>
+        <p class="price">$3.00</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Powdered_sugar_donut.jpg" alt="Powdered Sugar Donut">
+        <h4>Powdered Sugar</h4>
+        <p>Soft, airy, and dusted with sweetness</p>
+        <p class="price">$2.00</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Donut Haven | Follow us: 
+      <a href="#">Instagram</a> |
+      <a href="#">Facebook</a> |
+      <a href="#">Twitter</a>
+    </p>
+    <p>Contact us: <a href="mailto:info@donuthaven.com">info@donuthaven.com</a></p>
+  </footer>
+
+</body>
+</html>
